@@ -1,6 +1,7 @@
 # Datasets and Zips
 music_dataset/
 music_dataset.zip
+*.zip
 
 # Temporary and Output files
 *.wav
@@ -9,10 +10,21 @@ music_dataset.zip
 *.h5
 __pycache__/
 .DS_Store
+.AppleDouble
+._*
+**/._*
 composition_history.json
 .streamlit/
 temp/
 tmp/
+.env
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Sample dataset (exclude from git to avoid huge size + Windows path issues)
+music_dataset_sample/
 
 # Heavy Models (Exceeding GitHub 100MB limit or bulk data)
 emonet/pretrained/
@@ -21,6 +33,8 @@ emonet/pickles/
 EMOPIA/exp/
 EMOPIA/docs/
 pretrained_transformer/loss_25_params.pt
+*.pth
+*.pt
 
 # Keep code but ignore results
 results/

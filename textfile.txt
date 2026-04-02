@@ -1,0 +1,3 @@
+URL to open in any device:
+
+https://major-project-gdrb54fyztdmlqsdyscayo.streamlit.app
